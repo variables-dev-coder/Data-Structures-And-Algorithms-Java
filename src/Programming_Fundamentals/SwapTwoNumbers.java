@@ -12,7 +12,7 @@ public class SwapTwoNumbers {
         System.out.println("b = " + b);
 
         // Swapping logic
-        
+
         int temp = a;
         a = b;
         b = temp;
